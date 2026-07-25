@@ -12,7 +12,7 @@ redirect_from:
 </div>
 
 <div style="margin-bottom: -1px;">
-🧠 My research interest focuses on LLM-based code intelligence.
+🧠 My research interest focuses on LLM-based code intelligence. I aspire to conduct impactful research and contribute to the advancement of AI-powered software engineering.
 </div>
 
 <div>
