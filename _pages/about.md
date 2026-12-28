@@ -23,14 +23,14 @@ redirect_from:
 ## 🔥 News
 {: #news}
 
-- *2026.12* 💥💥 One second-author paper, [SpecGuardBench](https://arxiv.org/abs/2610.16870), was accepted at **ICLR 2027**!
-- *2026.04* 💥💥 One first-author paper, **TraceDev**, was directly accepted at **ISSTA 2026** with an acceptance rate of **9%**!
+- *2026.12* 💥💥 One second-author paper **SpecGuardBench** was accepted at **ICLR 2027**!
+- *2026.04* 💥💥 One first-author paper **TraceDev** was directly accepted at **ISSTA 2026** with an acceptance rate of **9%**!
 - *2025.03* 💥💥 One second-author paper was accepted at **FSE-Industry 2025**!
 
 ## 📝 Publications
 {: #publications}
 
-* **<span style="color: green;">[ICLR’27]</span>** [SpecGuardBench](https://arxiv.org/abs/2610.16870): Can Coding Agents Construct Reliable Validation Harnesses from Natural Language Specifications?<br>
+* **<span style="color: red;">[ICLR’27]</span>** SpecGuardBench: Can Coding Agents Construct Reliable Validation Harnesses from Natural Language Specifications?<br>
   (Zhiqing Zhong, **Mingyu Chen**, Aoyang Fang, Yuzhong Zhang, Haoye Tian, Lionel Briand, Boxi Yu, Pinjia He*.)
 
 * **<span style="color: green;">[ISSTA’26]</span>** TraceDev: A Traceability-Driven Multi-Agent Framework for Requirement-to-Code Development<br>
