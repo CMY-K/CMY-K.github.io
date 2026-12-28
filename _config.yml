@@ -25,16 +25,16 @@ author:
   avatar           : "photo1.jpg"
   name             : "Mingyu Chen 陈铭瑜"
   pronouns         : # example: "she/her"  
-  bio              : "Undergraduate Student"
+  bio              : "First-year Ph.D. student"
   motto            : "Luck favors the prepared mind."
   location         : "Shenzhen, China"
-  employer         : "HITSZ"
+  employer         : "CUHKSZ"
   uri              : # https://cmy-k.github.io
-  email            : "mingyuchen8248@gmail.com" 
+  email            : "mingyuchen8248@gmail.com"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : # "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=NbqdECoAAAAJ&hl=en"
   impactstory      : # URL
   orcid            : # "http://orcid.org/yourorcidurl"
   semantic         : # URL

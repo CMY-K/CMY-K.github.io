@@ -12,6 +12,11 @@ var $hlinks = $('#site-nav .hidden-links');
 
 var breaks = [];
 
+function closeNav() {
+  $hlinks.addClass('hidden');
+  $btn.removeClass('close').attr('aria-expanded', 'false');
+}
+
 function updateNav() {
 
   var availableSpace = $btn.hasClass('hidden') ? $nav.width() : $nav.width() - $btn.width() - 30;
@@ -48,8 +53,7 @@ function updateNav() {
     // Hide the dropdown btn if hidden list is empty
     if(breaks.length < 1) {
       $btn.addClass('hidden');
-      $btn.removeClass('close');
-      $hlinks.addClass('hidden');
+      closeNav();
     }
   }
 
@@ -63,13 +67,15 @@ function updateNav() {
 $(window).on('resize', function() {
   updateNav();
 });
-screen.orientation.addEventListener("change", function(){
-  updateNav();
-});
+if (screen.orientation && screen.orientation.addEventListener) {
+  screen.orientation.addEventListener("change", updateNav);
+}
 
 $btn.on('click', function() {
   $hlinks.toggleClass('hidden');
-  $(this).toggleClass('close');
+  $(this).toggleClass('close').attr('aria-expanded', !$hlinks.hasClass('hidden'));
 });
+
+$nav.on('click', 'a', closeNav);
 
 updateNav();
